@@ -1,9 +1,0 @@
-Apple
-SmartPhones
-1200
-Xiaomi
-Phones
-800
-Nokia
-Phones
-7500
